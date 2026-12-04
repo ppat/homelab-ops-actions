@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.3.1](https://github.com/ppat/homelab-ops-actions/compare/v3.3.0...v3.3.1) (2026-12-04)
+
+
+### 🚀 Enhancements + Bug Fixes
+
+* **dev-tools:** update astral-sh/uv (0.13.10 -&gt; 0.13.12) ([#275](https://github.com/ppat/homelab-ops-actions/issues/275)) ([54e1a83](https://github.com/ppat/homelab-ops-actions/commit/54e1a83624c85a39fb444ae9196246ff8a6c5e77))
+* update home-operations/flate (v0.8.0 -&gt; v0.8.1) ([#274](https://github.com/ppat/homelab-ops-actions/issues/274)) ([1bba2f1](https://github.com/ppat/homelab-ops-actions/commit/1bba2f1e5be2b06628e02b2c6b9707b158f34a33))
+
 ## [3.3.0](https://github.com/ppat/homelab-ops-actions/compare/v3.2.0...v3.3.0) (2026-12-01)
 
 
