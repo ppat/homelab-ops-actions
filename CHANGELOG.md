@@ -1,5 +1,29 @@
 # Changelog
 
+## [3.4.0](https://github.com/ppat/homelab-ops-actions/compare/v3.3.0...v3.4.0) (2026-12-19)
+
+
+### 🧹 Miscellaneous
+
+* **dev-tools:** update jdx/mise (v2026.11.14 -&gt; v2026.12.5) ([#281](https://github.com/ppat/homelab-ops-actions/issues/281)) ([cf4d061](https://github.com/ppat/homelab-ops-actions/commit/cf4d061d9fb56e7bd8c876623a03e94d683ab45a))
+* **dev-tools:** update jdx/mise (v2026.12.5 -&gt; v2026.12.7) ([#284](https://github.com/ppat/homelab-ops-actions/issues/284)) ([99c9522](https://github.com/ppat/homelab-ops-actions/commit/99c9522af42e3a1e4fe1e9b984685d6b3ebc1303))
+
+
+### ✨ Features
+
+* **github-actions:** update ppat/github-workflows (v10.0.0 -&gt; v10.1.0) ([#285](https://github.com/ppat/homelab-ops-actions/issues/285)) ([cc2de30](https://github.com/ppat/homelab-ops-actions/commit/cc2de3025a7908c278e07a2329973bed1c2238c0))
+
+
+### 🚀 Enhancements + Bug Fixes
+
+* **dev-tools:** update astral-sh/uv (0.13.10 -&gt; 0.13.12) ([#275](https://github.com/ppat/homelab-ops-actions/issues/275)) ([54e1a83](https://github.com/ppat/homelab-ops-actions/commit/54e1a83624c85a39fb444ae9196246ff8a6c5e77))
+* **dev-tools:** update astral-sh/uv (0.13.12 -&gt; 0.13.13) ([#280](https://github.com/ppat/homelab-ops-actions/issues/280)) ([d5a662f](https://github.com/ppat/homelab-ops-actions/commit/d5a662fedb2fa1c20e89b348f276f584452a5bec))
+* **dev-tools:** update astral-sh/uv (0.13.13 -&gt; 0.13.14) ([#282](https://github.com/ppat/homelab-ops-actions/issues/282)) ([84b693d](https://github.com/ppat/homelab-ops-actions/commit/84b693dbe5b03718324d12f0215ac6f9ed6ca10a))
+* **dev-tools:** update astral-sh/uv (0.13.14 -&gt; 0.13.15) ([#283](https://github.com/ppat/homelab-ops-actions/issues/283)) ([89b812a](https://github.com/ppat/homelab-ops-actions/commit/89b812a3b135b46a7349ab39942e471c76a6f51e))
+* **dev-tools:** update astral-sh/uv (0.13.15 -&gt; 0.13.17) ([#286](https://github.com/ppat/homelab-ops-actions/issues/286)) ([11da8a6](https://github.com/ppat/homelab-ops-actions/commit/11da8a68113f2d2a2984481f339eb5427a4157ee))
+* update home-operations/flate (v0.8.0 -&gt; v0.8.1) ([#274](https://github.com/ppat/homelab-ops-actions/issues/274)) ([1bba2f1](https://github.com/ppat/homelab-ops-actions/commit/1bba2f1e5be2b06628e02b2c6b9707b158f34a33))
+* update home-operations/flate (v0.8.1 -&gt; v0.8.2) ([#278](https://github.com/ppat/homelab-ops-actions/issues/278)) ([c229a91](https://github.com/ppat/homelab-ops-actions/commit/c229a9160cdbc466a297d5bb918ff12fbe08b8b7))
+
 ## [3.3.0](https://github.com/ppat/homelab-ops-actions/compare/v3.2.0...v3.3.0) (2026-12-01)
 
 
