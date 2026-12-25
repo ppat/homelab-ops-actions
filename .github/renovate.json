@@ -17,6 +17,7 @@
     "enabled": true
   },
   "extends": [
+    "github>ppat/homelab-ops-actions//.github/renovate/config-migration",
     ":ignoreModulesAndTests",
     "abandonments:recommended",
     "docker:pinDigests",

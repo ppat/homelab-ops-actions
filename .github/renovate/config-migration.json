@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Config migration PRs get the header chore(renovate). Renovate hardcodes semanticCommitScope 'config' for them (lib/workers/repository/config-migration/branch/commit-message.ts), which commitlint rejects, and builds them from the top-level config without applying packageRules. A top-level commitMessagePrefix is the only setting it honours there, so it is set here and every upgrade clears it again below. Load this preset first in 'extends', so the rule clearing the prefix runs before every preset or local rule that sets its own prefix (the breaking-change markers)",
+  "commitMessagePrefix": "chore(renovate):",
+  "packageRules": [
+    {
+      "description": "Clear the migration-only prefix above for every upgrade, so version-update PRs keep building their header from semanticCommitType and semanticCommitScope. matchRepositories matches every upgrade (each one carries its repository) and is here only because a packageRule needs a selector. A non-empty commitMessagePrefix would bypass semantic-commit assembly entirely",
+      "commitMessagePrefix": "",
+      "matchRepositories": ["/.*/"]
+    }
+  ]
+}
