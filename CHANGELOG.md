@@ -1,5 +1,17 @@
 # Changelog
 
+## [3.4.1](https://github.com/ppat/homelab-ops-actions/compare/v3.4.0...v3.4.1) (2026-12-25)
+
+
+### 🧹 Miscellaneous
+
+* **renovate:** track pre-commit's default language versions ([#297](https://github.com/ppat/homelab-ops-actions/issues/297)) ([d01b2e2](https://github.com/ppat/homelab-ops-actions/commit/d01b2e2998ddb850886d981390d7a53a691dbdea))
+
+
+### 🚀 Enhancements + Bug Fixes
+
+* make setup-repository-tools cache keys platform-specific ([#296](https://github.com/ppat/homelab-ops-actions/issues/296)) ([9055ba2](https://github.com/ppat/homelab-ops-actions/commit/9055ba27cb46456baf1e56480e7978beef6a3c49))
+
 ## [3.4.0](https://github.com/ppat/homelab-ops-actions/compare/v3.3.0...v3.4.0) (2026-12-25)
 
 
