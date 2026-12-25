@@ -1,5 +1,41 @@
 # Changelog
 
+## [3.4.0](https://github.com/ppat/homelab-ops-actions/compare/v3.3.0...v3.4.0) (2026-12-25)
+
+
+### 🧹 Miscellaneous
+
+* **dev-tools:** update davidanson/markdownlint-cli2 (non-major) ([#294](https://github.com/ppat/homelab-ops-actions/issues/294)) ([6830330](https://github.com/ppat/homelab-ops-actions/commit/683033099b89dd5d01c21b0ed6e684a138a73568))
+* **dev-tools:** update jdx/mise (v2026.11.14 -&gt; v2026.12.5) ([#281](https://github.com/ppat/homelab-ops-actions/issues/281)) ([cf4d061](https://github.com/ppat/homelab-ops-actions/commit/cf4d061d9fb56e7bd8c876623a03e94d683ab45a))
+* **dev-tools:** update jdx/mise (v2026.12.14 -&gt; v2026.12.15) ([#293](https://github.com/ppat/homelab-ops-actions/issues/293)) ([d566c54](https://github.com/ppat/homelab-ops-actions/commit/d566c54c50708f72e8126e1f56201997171dbc38))
+* **dev-tools:** update jdx/mise (v2026.12.5 -&gt; v2026.12.7) ([#284](https://github.com/ppat/homelab-ops-actions/issues/284)) ([99c9522](https://github.com/ppat/homelab-ops-actions/commit/99c9522af42e3a1e4fe1e9b984685d6b3ebc1303))
+* **dev-tools:** update jdx/mise (v2026.12.7 -&gt; v2026.12.14) ([#290](https://github.com/ppat/homelab-ops-actions/issues/290)) ([f0ae426](https://github.com/ppat/homelab-ops-actions/commit/f0ae426607ef38586f3230cfff5f296804d47a6a))
+* **dev-tools:** update pre-commit packages (non-major) ([#272](https://github.com/ppat/homelab-ops-actions/issues/272)) ([7855a7e](https://github.com/ppat/homelab-ops-actions/commit/7855a7e0caa4253f10bc24577e2029525816cabe))
+* **renovate:** migrate config .github/renovate.json ([#288](https://github.com/ppat/homelab-ops-actions/issues/288)) ([0fe9149](https://github.com/ppat/homelab-ops-actions/commit/0fe9149f3b6a543c3364a0bb692a5bc9db80f3f2))
+
+
+### ✨ Features
+
+* **dev-tools:** update astral-sh/uv (0.13.17 -&gt; 0.14.0) ([#291](https://github.com/ppat/homelab-ops-actions/issues/291)) ([5915ba1](https://github.com/ppat/homelab-ops-actions/commit/5915ba1bcd429c628c7897c58b0d86dbef1cf36b))
+* **github-actions:** update actions/create-github-app-token (v3.4.0 -&gt; v3.5.0) ([#289](https://github.com/ppat/homelab-ops-actions/issues/289)) ([3230b08](https://github.com/ppat/homelab-ops-actions/commit/3230b08340623fa8826b6000700d810f74516f8a))
+* **github-actions:** update jdx/mise-action (v5.2.5 -&gt; v5.3.0) ([#276](https://github.com/ppat/homelab-ops-actions/issues/276)) ([62c27c3](https://github.com/ppat/homelab-ops-actions/commit/62c27c3019fb9f7a8accdcff9360e55ff05d5cb9))
+* **github-actions:** update jdx/mise-action (v5.3.0 -&gt; v5.7.0) ([#295](https://github.com/ppat/homelab-ops-actions/issues/295)) ([df85f02](https://github.com/ppat/homelab-ops-actions/commit/df85f02831d5f326b26fa7d8f1f3388982c961fc))
+* **github-actions:** update ppat/github-workflows (v10.0.0 -&gt; v10.1.0) ([#285](https://github.com/ppat/homelab-ops-actions/issues/285)) ([cc2de30](https://github.com/ppat/homelab-ops-actions/commit/cc2de3025a7908c278e07a2329973bed1c2238c0))
+
+
+### 🚀 Enhancements + Bug Fixes
+
+* **dev-tools:** update astral-sh/uv (0.13.10 -&gt; 0.13.12) ([#275](https://github.com/ppat/homelab-ops-actions/issues/275)) ([54e1a83](https://github.com/ppat/homelab-ops-actions/commit/54e1a83624c85a39fb444ae9196246ff8a6c5e77))
+* **dev-tools:** update astral-sh/uv (0.13.12 -&gt; 0.13.13) ([#280](https://github.com/ppat/homelab-ops-actions/issues/280)) ([d5a662f](https://github.com/ppat/homelab-ops-actions/commit/d5a662fedb2fa1c20e89b348f276f584452a5bec))
+* **dev-tools:** update astral-sh/uv (0.13.13 -&gt; 0.13.14) ([#282](https://github.com/ppat/homelab-ops-actions/issues/282)) ([84b693d](https://github.com/ppat/homelab-ops-actions/commit/84b693dbe5b03718324d12f0215ac6f9ed6ca10a))
+* **dev-tools:** update astral-sh/uv (0.13.14 -&gt; 0.13.15) ([#283](https://github.com/ppat/homelab-ops-actions/issues/283)) ([89b812a](https://github.com/ppat/homelab-ops-actions/commit/89b812a3b135b46a7349ab39942e471c76a6f51e))
+* **dev-tools:** update astral-sh/uv (0.13.15 -&gt; 0.13.17) ([#286](https://github.com/ppat/homelab-ops-actions/issues/286)) ([11da8a6](https://github.com/ppat/homelab-ops-actions/commit/11da8a68113f2d2a2984481f339eb5427a4157ee))
+* **github-actions:** update sigstore/cosign-installer (v4.1.2 -&gt; v4.1.4) ([#279](https://github.com/ppat/homelab-ops-actions/issues/279)) ([f12d818](https://github.com/ppat/homelab-ops-actions/commit/f12d81816a75c892f65c0bf1626ca5e120d8b30e))
+* update home-operations/flate (v0.8.0 -&gt; v0.8.1) ([#274](https://github.com/ppat/homelab-ops-actions/issues/274)) ([1bba2f1](https://github.com/ppat/homelab-ops-actions/commit/1bba2f1e5be2b06628e02b2c6b9707b158f34a33))
+* update home-operations/flate (v0.8.1 -&gt; v0.8.2) ([#278](https://github.com/ppat/homelab-ops-actions/issues/278)) ([c229a91](https://github.com/ppat/homelab-ops-actions/commit/c229a9160cdbc466a297d5bb918ff12fbe08b8b7))
+* update home-operations/flate (v0.8.2 -&gt; v0.8.3) ([#292](https://github.com/ppat/homelab-ops-actions/issues/292)) ([1b36df0](https://github.com/ppat/homelab-ops-actions/commit/1b36df0dab4ab822c1618316444784aa01a27395))
+* update sigstore/cosign (v3.1.6 -&gt; v3.1.7) ([#287](https://github.com/ppat/homelab-ops-actions/issues/287)) ([553cc55](https://github.com/ppat/homelab-ops-actions/commit/553cc557b2e1f011da05df6cdd8a86b4c064832a))
+
 ## [3.3.0](https://github.com/ppat/homelab-ops-actions/compare/v3.2.0...v3.3.0) (2026-12-01)
 
 
