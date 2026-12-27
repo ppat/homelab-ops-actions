@@ -38,6 +38,38 @@
       "matchFileNames": [
         "ci/test-data/**"
       ]
+    },
+    {
+      "description": "Language runtimes' package managers get the same 30-day soak on majors and minors as in ppat/dotfiles. matchPackageNames matches the packageName Renovate reports, which varies by datasource (npm reports bun, github-releases oven-sh/bun), so both spellings are listed. Patches are not soaked.",
+      "matchPackageNames": [
+        "bun",
+        "oven-sh/bun",
+        "astral-sh/uv",
+        "uv"
+      ],
+      "matchUpdateTypes": [
+        "major",
+        "minor"
+      ],
+      "minimumReleaseAge": "30 days"
+    },
+    {
+      "description": "Language runtimes get the same 90-day soak on majors and minors as in ppat/dotfiles. Both spellings are listed for the same reason (node-version reports node, python-version reports python, a github-releases pin reports python/cpython). Patches are not soaked.",
+      "matchPackageNames": [
+        "go",
+        "golang/go",
+        "node",
+        "nodejs",
+        "python",
+        "python/cpython",
+        "rust",
+        "rust-lang/rust"
+      ],
+      "matchUpdateTypes": [
+        "major",
+        "minor"
+      ],
+      "minimumReleaseAge": "90 days"
     }
   ],
   "prConcurrentLimit": 0,
