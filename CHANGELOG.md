@@ -1,5 +1,23 @@
 # Changelog
 
+## [3.5.0](https://github.com/ppat/homelab-ops-actions/compare/v3.4.1...v3.5.0) (2026-12-27)
+
+
+### 🧹 Miscellaneous
+
+* **renovate:** soak language runtime majors and minors like ppat/dotfiles ([#304](https://github.com/ppat/homelab-ops-actions/issues/304)) ([8493b75](https://github.com/ppat/homelab-ops-actions/commit/8493b75fa72ac3f3e7a21adee3defbf03b28161c))
+
+
+### ✨ Features
+
+* **github-actions:** update ppat/github-workflows (v10.1.0 -&gt; v11.0.0) ([#302](https://github.com/ppat/homelab-ops-actions/issues/302)) ([dbac139](https://github.com/ppat/homelab-ops-actions/commit/dbac139412b7cfa8ef01838d425f7c03b83946c3))
+* update node (v26.13.0 -&gt; v26.15.1) ([#301](https://github.com/ppat/homelab-ops-actions/issues/301)) ([1a6ced1](https://github.com/ppat/homelab-ops-actions/commit/1a6ced112f89f90d12a2a0827a66b9096b9c6e18))
+
+
+### 🚀 Enhancements + Bug Fixes
+
+* update python (3.15.2 -&gt; 3.15.3) ([#300](https://github.com/ppat/homelab-ops-actions/issues/300)) ([16a5e0f](https://github.com/ppat/homelab-ops-actions/commit/16a5e0f6f1906d6a60906d6d7193687790cd0add))
+
 ## [3.4.1](https://github.com/ppat/homelab-ops-actions/compare/v3.4.0...v3.4.1) (2026-12-25)
 
 
