@@ -86,8 +86,14 @@ runs:
       # path but renders an empty one as a full addition or removal.
       mkdir -p "current/${PATH_AFTER}" "base/${PATH_BEFORE}"
       read -ra other_params <<< "${OTHER_PARAMS}"
+      # flate has no flag for an ignore file, it reads .krmignore at each scan root. The base
+      # tree gets the PR's copy too, so both sides are filtered alike even before the base
+      # branch carries the file.
       if [[ -n "${KRMIGNORE}" ]]; then
-        other_params+=(--krmignore "current/${KRMIGNORE}")
+        if [[ "${KRMIGNORE}" != "${PATH_AFTER}/.krmignore" ]]; then
+          cp "current/${KRMIGNORE}" "current/${PATH_AFTER}/.krmignore"
+        fi
+        cp "current/${KRMIGNORE}" "base/${PATH_BEFORE}/.krmignore"
       fi
       flate --version
       flate diff "${RESOURCE_TYPE}" \
