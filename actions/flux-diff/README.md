@@ -18,7 +18,8 @@ expose the resulting unified diff as an output.
 3. Runs `flate diff <resource_type> --path current/<path_after> --path-orig base/<path_before>
    --output diff --concurrency 1` and writes the result to `diff.patch`. A tree missing on one side
    is created empty first, so a tree added or removed by the PR renders as a full addition or
-   removal.
+   removal. When `krmignore` is set, the file is first copied to `.krmignore` at the root of both
+   trees, because flate reads the ignore file only from there and has no flag to name another.
 4. Reads `diff.patch` into the `diff` output.
 
 The calling job needs no checkout or tool setup of its own.
@@ -107,7 +108,7 @@ nothing.
 | `path_before` | yes | | Manifest tree in the base-branch checkout, relative to the repository root |
 | `path_after` | yes | | Manifest tree in the PR checkout, relative to the repository root |
 | `token` | yes | | Token for both checkouts and for mise's GitHub API calls |
-| `krmignore` | no | `""` | gitignore-style file in the PR checkout, relative to the repository root, of paths to leave out of both trees |
+| `krmignore` | no | `""` | gitignore-style file in the PR checkout, relative to the repository root, of paths to leave out of both trees. Replaces any `.krmignore` already at either tree's root |
 | `log_level` | no | `info` | `debug`, `info`, `warn` or `error`, in any case |
 | `other_params` | no | `""` | Additional `flate diff` flags, split on whitespace (e.g. `--api-versions monitoring.coreos.com/v1`) |
 | `flate_version` | no | pinned release (Renovate-tracked) | flate release to install |
