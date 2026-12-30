@@ -20,7 +20,9 @@ expose the resulting unified diff as an output.
    is created empty first, so a tree added or removed by the PR renders as a full addition or
    removal. When `krmignore` is set, the file is first copied to `.krmignore` at the root of both
    trees, because flate reads the ignore file only from there and has no flag to name another.
-4. Reads `diff.patch` into the `diff` output.
+4. Reads `diff.patch` into the `diff` output. A diff over `max_bytes` is cut at the last whole line
+   that fits, a `# diff truncated: ...` line is appended, and the step emits a warning. The full
+   diff is always printed in the "Generate Diff" step log.
 
 The calling job needs no checkout or tool setup of its own.
 
@@ -110,6 +112,7 @@ nothing.
 | `token` | yes | | Token for both checkouts and for mise's GitHub API calls |
 | `krmignore` | no | `""` | gitignore-style file in the PR checkout, relative to the repository root, of paths to leave out of both trees. Replaces any `.krmignore` already at either tree's root |
 | `log_level` | no | `info` | `debug`, `info`, `warn` or `error`, in any case |
+| `max_bytes` | no | `64000` | Largest `diff` output in bytes. GitHub rejects comment bodies over 65,536 characters, and a runner cannot pass an env var over 128 KiB to a process, which `comment-on-pr` needs. `0` disables truncation |
 | `other_params` | no | `""` | Additional `flate diff` flags, split on whitespace (e.g. `--api-versions monitoring.coreos.com/v1`) |
 | `flate_version` | no | pinned release (Renovate-tracked) | flate release to install |
 
@@ -117,7 +120,7 @@ nothing.
 
 | Output | Description |
 | --- | --- |
-| `diff` | Unified diff produced by `flate diff` (empty string if no changes) |
+| `diff` | Unified diff produced by `flate diff`, truncated to `max_bytes` (empty string if no changes) |
 
 ## Example
 
