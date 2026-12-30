@@ -16,6 +16,13 @@ inputs:
   log_level:
     required: false
     default: info
+  max_bytes:
+    required: false
+    description: largest `diff` output in bytes, cut at a line boundary with a marker line appended; 0 disables
+    # GitHub rejects comment bodies over 65,536 characters, and a runner cannot pass an env var
+    # over 128 KiB to a process. The margin leaves room for the caller's code fence and
+    # comment-on-pr's hidden identifier.
+    default: "64000"
   other_params:
     required: false
     default: ""
@@ -109,11 +116,25 @@ runs:
   - name: Generate Diff
     id: diff
     shell: bash
+    env:
+      MAX_BYTES: ${{ inputs.max_bytes }}
     # yamllint disable-line rule:indentation
     run: |
-      echo 'diff<<EOF' >> $GITHUB_OUTPUT
-      cat diff.patch >> $GITHUB_OUTPUT
-      echo 'EOF' >> $GITHUB_OUTPUT
+      set -euo pipefail
+      output=diff.patch
+      size=$(wc -c < diff.patch)
+      if (( MAX_BYTES > 0 && size > MAX_BYTES )); then
+        # Lines are kept whole while they fit in the budget, minus room for the marker line.
+        LC_ALL=C awk -v budget="$(( MAX_BYTES - 256 ))" \
+          '{ n += length($0) + 1; if (n > budget) exit; print }' diff.patch > diff.truncated.patch
+        printf '# diff truncated: %d of %d bytes shown, the full diff is in the "Generate Diff" step log\n' \
+          "$(wc -c < diff.truncated.patch)" "${size}" >> diff.truncated.patch
+        output=diff.truncated.patch
+        echo "::warning::flux-diff output truncated from ${size} to $(wc -c < "${output}") bytes"
+      fi
+      echo 'diff<<EOF' >> "${GITHUB_OUTPUT}"
+      cat "${output}" >> "${GITHUB_OUTPUT}"
+      echo 'EOF' >> "${GITHUB_OUTPUT}"
       echo
       if [ -s diff.patch ]; then
         echo "Changes detected:"
