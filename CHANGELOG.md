@@ -1,5 +1,22 @@
 # Changelog
 
+## [3.6.0](https://github.com/ppat/homelab-ops-actions/compare/v3.5.0...v3.6.0) (2026-12-30)
+
+
+### 🧹 Miscellaneous
+
+* **dev-tools:** update jdx/mise (v2026.12.15 -&gt; v2026.12.19) ([#305](https://github.com/ppat/homelab-ops-actions/issues/305)) ([3a62f38](https://github.com/ppat/homelab-ops-actions/commit/3a62f38ef64778fa49a846385f4f6a78862a38b2))
+
+
+### ✨ Features
+
+* **github-actions:** update ppat/github-workflows (v11.0.0 -&gt; v12.0.0) ([#306](https://github.com/ppat/homelab-ops-actions/issues/306)) ([2c631d4](https://github.com/ppat/homelab-ops-actions/commit/2c631d421334e5f65d5b09047593a25bc09be78f))
+
+
+### 🚀 Enhancements + Bug Fixes
+
+* pass flux-diff's krmignore to flate as a root .krmignore in both trees ([#307](https://github.com/ppat/homelab-ops-actions/issues/307)) ([b89cf43](https://github.com/ppat/homelab-ops-actions/commit/b89cf434f16ed0c2aca50e1e3aba4c3696bd1dae))
+
 ## [3.5.0](https://github.com/ppat/homelab-ops-actions/compare/v3.4.1...v3.5.0) (2026-12-27)
 
 
