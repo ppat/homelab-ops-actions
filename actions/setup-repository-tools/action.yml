@@ -92,7 +92,7 @@ runs:
         ${{ steps.cache-key.outputs.platform }}-${{ inputs.extra_cache_key }}-${{ steps.cache-key.outputs.cache_key }}-
 
   - name: Setup mise
-    uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
+    uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
     env:
       MISE_GITHUB_TOKEN: ${{ inputs.token }}
       # yamllint disable-line rule:line-length
