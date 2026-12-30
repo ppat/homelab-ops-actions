@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.7.0](https://github.com/ppat/homelab-ops-actions/compare/v3.6.0...v3.7.0) (2026-12-30)
+
+
+### ✨ Features
+
+* **github-actions:** update jdx/mise-action (v5.7.0 -&gt; v5.8.0) ([#312](https://github.com/ppat/homelab-ops-actions/issues/312)) ([205f254](https://github.com/ppat/homelab-ops-actions/commit/205f2546260839047883424c62c28cd69946a2e7))
+
+
+### 🚀 Enhancements + Bug Fixes
+
+* **github-actions:** update peter-evans/dockerhub-description (v5.0.0 -&gt; v5.0.1) ([#311](https://github.com/ppat/homelab-ops-actions/issues/311)) ([e0f9ab6](https://github.com/ppat/homelab-ops-actions/commit/e0f9ab6827337a8b8a34d55610249d245349a0a1))
+* truncate flux-diff output to max_bytes so large diffs still post ([#309](https://github.com/ppat/homelab-ops-actions/issues/309)) ([fb839d6](https://github.com/ppat/homelab-ops-actions/commit/fb839d6fa928d30f6e726dd534dc314a4caac662))
+
 ## [3.6.0](https://github.com/ppat/homelab-ops-actions/compare/v3.5.0...v3.6.0) (2026-12-30)
 
 
