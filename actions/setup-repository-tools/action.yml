@@ -35,7 +35,7 @@ inputs:
   mise_version:
     required: false
     # renovate: datasource=github-releases depName=jdx/mise
-    default: "v2026.12.19"
+    default: "v2026.12.21"
   token:
     required: true
 
